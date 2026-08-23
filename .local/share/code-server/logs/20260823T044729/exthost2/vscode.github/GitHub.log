@@ -1,1 +1,2 @@
 2026-08-23 04:49:31.774 [info] Log level: Info
+2026-08-23 04:59:08.628 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_getCommitAuthor] Failed to get commit author for tejasrgaikwad1/tejas-capstone/1a50f078a3d4778941259ab98a69013451462fda: TypeError: Cannot read properties of null (reading 'author')
