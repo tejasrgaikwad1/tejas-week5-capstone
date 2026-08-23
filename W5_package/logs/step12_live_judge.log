@@ -1,0 +1,27 @@
+STEP:        step12_live_judge
+DESCRIPTION: LIVE gpt-4o judge_one (if API key)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:54:26+00:00
+COMMAND:
+    python -c "
+    import sys, os, asyncio; sys.path.insert(0, '.')
+    key = os.environ.get('OPENAI_API_KEY', '').strip()
+    if not key or key.startswith('sk-fake'):
+        print('SKIP — no real OPENAI_API_KEY in environment')
+        sys.exit(0)
+    from src.eval.judge import judge_one
+    result = asyncio.run(judge_one(
+        'What is the company leave policy?',
+        'Employees get 20 days of paid leave per year.',
+        'Employees get 20 days of paid leave per year, accrued monthly.',
+        judge_model='gpt-4o',
+    ))
+    print(f'live judge — accuracy={result.accuracy}, groundedness={result.groundedness}, format={result.format}')
+    print(f'reasoning: {result.reasoning[:120]}')
+    "
+--- OUTPUT ---
+live judge — accuracy=2, groundedness=3, format=3
+reasoning: The candidate answer accurately states the total number of paid leave days available per year, aligning with the ideal a
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

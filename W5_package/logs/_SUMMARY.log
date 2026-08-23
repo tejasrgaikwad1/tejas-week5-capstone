@@ -1,0 +1,43 @@
+W5 Verification Run
+===================
+Timestamp:    2026-06-20T19:53:01+00:00
+PWD:          /voc/work/W5_package
+Python:       Python 3.10.14
+Has API key:  True
+Uvicorn port: 8000
+
+STEP                                              VERDICT                         DESCRIPTION
+----                                              -------                         -----------
+step0_python_version                              PASS                            Python version
+step0_openai_key                                  PASS                            OPENAI_API_KEY present
+step0_pip_install                                 PASS                            pip install -r requirements.txt
+step0_imports_ok                                  PASS                            All required packages importable
+step1_layout_complete                             PASS                            Every canonical W5 file at expected path
+step2_w4_carryover                                PASS                            W4 modules (models, cost, pipeline) still import + work
+step3_golden_sample                               PASS                            golden_set.jsonl (3-entry sample) validates
+step3_golden_full                                 PASS                            golden_set_full.jsonl (20 entries, 14/4/2 coverage)
+step3_golden_bad_entry                            PASS                            Invalid id format raises (negative test)
+step4_judge_rubric                                PASS                            RUBRIC_PROMPT is substantive + names 3 dimensions
+step4_judge_tool                                  PASS                            RATE_ANSWER_TOOL well-formed
+step4_judge_score                                 PASS                            JudgeScore shape + mean property
+step5_pairwise_tool                               PASS                            PAIRWISE_TOOL well-formed
+step5_pairwise_bias                               PASS                            PairwiseResult flags position bias (forward/reverse disagree)
+step6_cc_shapes                                   PASS                            Round + CriticCreatorTrace construct
+step7_store_eval_runs                             PASS                            ensure_schema creates eval_runs table (alongside answers)
+step7_store_eval_idempotent                       PASS                            ensure_schema idempotent (W5)
+step8_health                                      PASS                            /health still 200
+step8_ask_batched                                 PASS                            /ask_batched still returns 6-field W4 contract
+step9_uvicorn_start                               PASS                            Start uvicorn src.api.main:app
+step9_curl_health                                 PASS                            curl /health
+step9_curl_ask_batched                            PASS                            curl /ask_batched
+step9_uvicorn_stop                                PASS                            Stop uvicorn cleanly
+step10_run_eval_lab                               PASS                            scripts/run_eval.py --help (lab command)
+step10_run_eval_pp                                PASS                            scripts/run_eval.py --help (with PYTHONPATH=.)
+step10_run_pairwise_lab                           PASS                            scripts/run_pairwise.py --help (lab command)
+step10_run_pairwise_pp                            PASS                            scripts/run_pairwise.py --help (with PYTHONPATH=.)
+step10_run_critic_creator_lab                     PASS                            scripts/run_critic_creator.py --help (lab command)
+step10_run_critic_creator_pp                      PASS                            scripts/run_critic_creator.py --help (with PYTHONPATH=.)
+step10_compute_calibration_lab                    PASS                            scripts/compute_calibration.py --help (lab command)
+step10_compute_calibration_pp                     PASS                            scripts/compute_calibration.py --help (with PYTHONPATH=.)
+step11_pytest                                     PASS                            pytest tests/ -q (W4 + W5 tests)
+step12_live_judge                                 PASS                            LIVE gpt-4o judge_one (if API key)

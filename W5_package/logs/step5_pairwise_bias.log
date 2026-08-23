@@ -1,0 +1,17 @@
+STEP:        step5_pairwise_bias
+DESCRIPTION: PairwiseResult flags position bias (forward/reverse disagree)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:53+00:00
+COMMAND:
+    python -c "
+    import sys; sys.path.insert(0, '.')
+    from src.eval.pairwise import PairwiseResult
+    r = PairwiseResult(question='q', forward_winner='A', reverse_winner='B', overall='ambiguous', forward_reasoning='f', reverse_reasoning='r')
+    print(f'position_bias_detected: {r.position_bias_detected}')
+    assert r.position_bias_detected is True
+    "
+--- OUTPUT ---
+position_bias_detected: True
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

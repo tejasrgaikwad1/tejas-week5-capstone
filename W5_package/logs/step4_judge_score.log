@@ -1,0 +1,17 @@
+STEP:        step4_judge_score
+DESCRIPTION: JudgeScore shape + mean property
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:52+00:00
+COMMAND:
+    python -c "
+    import sys; sys.path.insert(0, '.')
+    from src.eval.judge import JudgeScore
+    s = JudgeScore(accuracy=4, groundedness=3, format=4, reasoning='solid')
+    print(f'JudgeScore mean: {s.mean}')
+    assert abs(s.mean - 11/3) < 0.01
+    "
+--- OUTPUT ---
+JudgeScore mean: 3.6666666666666665
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

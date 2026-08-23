@@ -1,0 +1,17 @@
+STEP:        step9_uvicorn_stop
+DESCRIPTION: Stop uvicorn cleanly
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:54:03+00:00
+COMMAND:
+    if [ -f '/voc/work/W5_package/logs/_uvicorn.pid' ]; then
+            pid=$(cat '/voc/work/W5_package/logs/_uvicorn.pid')
+            kill $pid 2>/dev/null; sleep 1
+            kill -0 $pid 2>/dev/null && kill -9 $pid 2>/dev/null
+            rm -f '/voc/work/W5_package/logs/_uvicorn.pid'
+            echo 'uvicorn stopped'
+        else echo 'no pid'; exit 1; fi
+--- OUTPUT ---
+uvicorn stopped
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

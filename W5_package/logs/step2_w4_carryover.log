@@ -1,0 +1,21 @@
+STEP:        step2_w4_carryover
+DESCRIPTION: W4 modules (models, cost, pipeline) still import + work
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:49+00:00
+COMMAND:
+    python -c "
+    import sys; sys.path.insert(0, '.')
+    from src.pipeline.models import Answer, Question
+    from src.pipeline.cost import compute_cost_usd
+    from src.pipeline.pipeline import ask_llm, ANSWER_TOOL
+    a = Answer(content='x', cost_usd=0.0, retries=0)
+    assert a.schema_version == 'v1'
+    cost = compute_cost_usd('gpt-4o-mini', 100, 50)
+    assert cost > 0
+    print('W4 carry-over OK: Answer.schema_version=v1, cost compute works, ANSWER_TOOL present')
+    "
+--- OUTPUT ---
+W4 carry-over OK: Answer.schema_version=v1, cost compute works, ANSWER_TOOL present
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

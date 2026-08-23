@@ -1,0 +1,30 @@
+STEP:        step10_run_critic_creator_pp
+DESCRIPTION: scripts/run_critic_creator.py --help (with PYTHONPATH=.)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:54:07+00:00
+COMMAND:
+    PYTHONPATH=. python scripts/run_critic_creator.py --help
+--- OUTPUT ---
+usage: run_critic_creator.py [-h] --golden-id GOLDEN_ID
+                             [--golden-set GOLDEN_SET]
+                             [--creator-model CREATOR_MODEL]
+                             [--judge-model JUDGE_MODEL]
+                             [--max-rounds MAX_ROUNDS] [--threshold THRESHOLD]
+                             [--output OUTPUT]
+
+W5 Lab Step 5 — Critic-Creator on one question
+
+options:
+  -h, --help            show this help message and exit
+  --golden-id GOLDEN_ID
+                        The id of the golden entry to run (e.g. g015)
+  --golden-set GOLDEN_SET
+  --creator-model CREATOR_MODEL
+  --judge-model JUDGE_MODEL
+  --max-rounds MAX_ROUNDS
+  --threshold THRESHOLD
+                        Mean score threshold for convergence (default 3.5/4)
+  --output OUTPUT
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

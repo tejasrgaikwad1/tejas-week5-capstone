@@ -1,0 +1,75 @@
+[2026-07-25T05:06:41.593Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-07-25T05:06:41.594Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-07-25T05:06:41.612Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-07-25T05:06:41.612Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-07-25T05:06:41.612Z] info    - Authentication is disabled
+[2026-07-25T05:06:41.612Z] info    - Not serving HTTPS
+[2026-07-25T05:06:41.612Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[05:06:42] 
+
+
+
+
+[05:06:42] Extension host agent started.
+[05:06:42] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+[05:06:42] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+[05:06:50] [172.16.9.1][f620ff75][ManagementConnection] New connection established.
+[05:06:54] [172.16.9.1][22550f5d][ExtensionHostConnection] New connection established.
+[05:06:54] [172.16.9.1][22550f5d][ExtensionHostConnection] <94> Launched Extension Host Process.
+[07:33:43] [172.16.9.1][f620ff75][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[2026-08-01T07:07:16.891Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-08-01T07:07:16.892Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-08-01T07:07:16.915Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-08-01T07:07:16.915Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-08-01T07:07:16.915Z] info    - Authentication is disabled
+[2026-08-01T07:07:16.915Z] info    - Not serving HTTPS
+[2026-08-01T07:07:16.915Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[07:07:19] 
+
+
+
+
+[07:07:19] Extension host agent started.
+[07:09:45] [172.16.13.65][9a100f4c][ManagementConnection] New connection established.
+[07:09:58] [172.16.13.65][3d913c87][ExtensionHostConnection] New connection established.
+[07:09:58] [172.16.13.65][3d913c87][ExtensionHostConnection] <77> Launched Extension Host Process.
+[07:38:44] [172.16.13.65][9a100f4c][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[07:38:44] [172.16.13.65][3d913c87][ExtensionHostConnection] <77> Extension Host Process exited with code: 0, signal: null.
+[2026-08-09T06:08:25.409Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-08-09T06:08:25.410Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-08-09T06:08:25.434Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-08-09T06:08:25.434Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-08-09T06:08:25.434Z] info    - Authentication is disabled
+[2026-08-09T06:08:25.434Z] info    - Not serving HTTPS
+[2026-08-09T06:08:25.434Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[06:08:26] 
+
+
+
+
+[06:08:26] Extension host agent started.
+[06:08:35] [172.16.13.129][b87e2a34][ManagementConnection] New connection established.
+[06:08:38] [172.16.13.129][70e6cc7d][ExtensionHostConnection] New connection established.
+[06:08:38] [172.16.13.129][70e6cc7d][ExtensionHostConnection] <91> Launched Extension Host Process.
+[07:37:11] [172.16.13.129][b87e2a34][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[2026-08-23T04:47:28.897Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-08-23T04:47:28.898Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-08-23T04:47:28.920Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-08-23T04:47:28.920Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-08-23T04:47:28.920Z] info    - Authentication is disabled
+[2026-08-23T04:47:28.920Z] info    - Not serving HTTPS
+[2026-08-23T04:47:28.920Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[04:47:29] 
+
+
+
+
+[04:47:29] Extension host agent started.
+[04:47:42] [172.16.2.193][c1930bd1][ManagementConnection] New connection established.
+[04:47:46] [172.16.2.193][68ab8c93][ExtensionHostConnection] New connection established.
+[04:47:46] [172.16.2.193][68ab8c93][ExtensionHostConnection] <91> Launched Extension Host Process.
+[04:49:02] [172.16.2.193][c1930bd1][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[04:49:03] [172.16.2.193][68ab8c93][ExtensionHostConnection] <91> Extension Host Process exited with code: 0, signal: null.
+[04:49:25] [172.16.2.193][0d5f6b67][ManagementConnection] New connection established.
+[04:49:28] [172.16.2.193][6ee56543][ExtensionHostConnection] New connection established.
+[04:49:28] [172.16.2.193][6ee56543][ExtensionHostConnection] <410> Launched Extension Host Process.

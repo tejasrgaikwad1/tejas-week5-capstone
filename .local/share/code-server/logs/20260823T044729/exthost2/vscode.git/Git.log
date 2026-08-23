@@ -1,0 +1,214 @@
+2026-08-23 04:49:31.767 [info] [main] Log level: Info
+2026-08-23 04:49:31.767 [info] [main] Validating found git in: "git"
+2026-08-23 04:49:31.767 [info] [main] Using git "2.25.1" from "git"
+2026-08-23 04:49:31.767 [info] [Model][doInitialScan] Initial repository scan started
+2026-08-23 04:49:31.767 [info] > git rev-parse --show-toplevel [3ms]
+2026-08-23 04:49:31.767 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.767 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:31.767 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.767 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:31.767 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.767 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:31.767 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.767 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:31.767 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.767 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:31.767 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.767 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:31.767 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.770 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:31.770 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.770 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:31.770 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.770 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:31.770 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:31.770 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-08-23 04:49:51.346 [info] > git rev-parse --show-toplevel [4ms]
+2026-08-23 04:49:51.347 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:54.086 [info] > git rev-parse --show-toplevel [3ms]
+2026-08-23 04:49:54.086 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:49:54.837 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:49:54.837 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:50:02.831 [info] > git rev-parse --show-toplevel [2ms]
+2026-08-23 04:50:02.832 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-08-23 04:53:02.693 [info] > git init [308ms]
+2026-08-23 04:53:02.707 [info] > git rev-parse --show-toplevel [10ms]
+2026-08-23 04:53:02.721 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [11ms]
+2026-08-23 04:53:02.728 [info] [Model][openRepository] Opened repository (path): /voc/work
+2026-08-23 04:53:02.728 [info] [Model][openRepository] Opened repository (real path): /voc/work
+2026-08-23 04:53:02.728 [info] [Model][openRepository] Opened repository (kind): repository
+2026-08-23 04:53:02.738 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:02.747 [info] > git config --get commit.template [10ms]
+2026-08-23 04:53:02.751 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [16ms]
+2026-08-23 04:53:02.752 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:02.780 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2026-08-23 04:53:03.156 [info] > git status -z -uall [397ms]
+2026-08-23 04:53:03.176 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:03.181 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-08-23 04:53:03.181 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:03.182 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2026-08-23 04:53:03.186 [info] > git config --get commit.template [14ms]
+2026-08-23 04:53:03.190 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [15ms]
+2026-08-23 04:53:03.193 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:03.243 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [43ms]
+2026-08-23 04:53:03.291 [info] > git status -z -uall [94ms]
+2026-08-23 04:53:03.520 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat -n50 --skip=0 --topo-order --decorate=full --stdin [13ms]
+2026-08-23 04:53:03.521 [info] fatal: bad revision 'refs/heads/master'
+2026-08-23 04:53:03.521 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/master"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/master'\n"
+}
+2026-08-23 04:53:04.215 [info] > git check-ignore -v -z --stdin [12ms]
+2026-08-23 04:53:07.262 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:07.270 [info] > git config --get commit.template [10ms]
+2026-08-23 04:53:07.277 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-08-23 04:53:07.277 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:07.297 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-08-23 04:53:07.371 [info] > git status -z -uall [92ms]
+2026-08-23 04:53:12.379 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:12.387 [info] > git config --get commit.template [9ms]
+2026-08-23 04:53:12.395 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-08-23 04:53:12.395 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:12.417 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-08-23 04:53:12.493 [info] > git status -z -uall [91ms]
+2026-08-23 04:53:17.502 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:17.509 [info] > git config --get commit.template [9ms]
+2026-08-23 04:53:17.517 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [15ms]
+2026-08-23 04:53:17.517 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:17.535 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-08-23 04:53:17.612 [info] > git status -z -uall [92ms]
+2026-08-23 04:53:22.621 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:22.627 [info] > git config --get commit.template [8ms]
+2026-08-23 04:53:22.636 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-08-23 04:53:22.636 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:22.654 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-08-23 04:53:22.729 [info] > git status -z -uall [90ms]
+2026-08-23 04:53:38.095 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:38.102 [info] > git config --get commit.template [10ms]
+2026-08-23 04:53:38.111 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [16ms]
+2026-08-23 04:53:38.111 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:38.129 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-08-23 04:53:38.208 [info] > git status -z -uall [95ms]
+2026-08-23 04:53:42.778 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat -n50 --skip=0 --topo-order --decorate=full --stdin [12ms]
+2026-08-23 04:53:42.778 [info] fatal: bad revision 'refs/heads/master'
+2026-08-23 04:53:42.778 [error] [GitHistoryProvider][provideHistoryItems] Failed to get history items with options '{"historyItemRefs":["refs/heads/master"],"limit":50,"skip":0}': Failed to execute git {
+  "exitCode": 128,
+  "gitCommand": "log",
+  "stdout": "",
+  "stderr": "fatal: bad revision 'refs/heads/master'\n"
+}
+2026-08-23 04:53:43.218 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:43.224 [info] > git config --get commit.template [9ms]
+2026-08-23 04:53:43.231 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-08-23 04:53:43.231 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:43.254 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [14ms]
+2026-08-23 04:53:43.305 [info] > git check-ignore -v -z --stdin [13ms]
+2026-08-23 04:53:43.330 [info] > git status -z -uall [93ms]
+2026-08-23 04:53:47.963 [info] > git check-ignore -v -z --stdin [13ms]
+2026-08-23 04:53:48.339 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:48.346 [info] > git config --get commit.template [8ms]
+2026-08-23 04:53:48.353 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-08-23 04:53:48.353 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:48.377 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2026-08-23 04:53:48.452 [info] > git status -z -uall [92ms]
+2026-08-23 04:53:49.744 [info] > git check-ignore -v -z --stdin [14ms]
+2026-08-23 04:53:53.461 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:53.468 [info] > git config --get commit.template [8ms]
+2026-08-23 04:53:53.476 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-08-23 04:53:53.476 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:53.502 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2026-08-23 04:53:53.579 [info] > git status -z -uall [96ms]
+2026-08-23 04:53:58.591 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:53:58.596 [info] > git config --get commit.template [8ms]
+2026-08-23 04:53:58.605 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-08-23 04:53:58.605 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:53:58.622 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-08-23 04:53:58.699 [info] > git status -z -uall [92ms]
+2026-08-23 04:54:03.706 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:54:03.714 [info] > git config --get commit.template [9ms]
+2026-08-23 04:54:03.721 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-08-23 04:54:03.721 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:54:03.741 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2026-08-23 04:54:03.819 [info] > git status -z -uall [95ms]
+2026-08-23 04:54:12.955 [info] > git add -A -- . [13ms]
+2026-08-23 04:54:12.955 [info] fatal: Unable to create '/voc/work/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
+2026-08-23 04:54:13.021 [info] > git add -A -- . [13ms]
+2026-08-23 04:54:13.021 [info] fatal: Unable to create '/voc/work/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
+2026-08-23 04:54:13.235 [info] > git add -A -- . [12ms]
+2026-08-23 04:54:13.235 [info] fatal: Unable to create '/voc/work/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
+2026-08-23 04:54:13.700 [info] > git add -A -- . [11ms]
+2026-08-23 04:54:13.700 [info] fatal: Unable to create '/voc/work/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
+2026-08-23 04:54:14.514 [info] > git add -A -- . [12ms]
+2026-08-23 04:54:14.514 [info] fatal: Unable to create '/voc/work/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
+2026-08-23 04:54:15.779 [info] > git add -A -- . [12ms]
+2026-08-23 04:54:15.779 [info] fatal: Unable to create '/voc/work/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
+2026-08-23 04:54:17.595 [info] > git add -A -- . [12ms]
+2026-08-23 04:54:17.595 [info] fatal: Unable to create '/voc/work/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.
+2026-08-23 04:54:18.967 [info] > git check-ignore -v -z --stdin [13ms]
+2026-08-23 04:54:19.683 [info] > git add -A -- . [12898ms]
+2026-08-23 04:54:20.062 [info] > git add -A -- . [13ms]
+2026-08-23 04:54:20.062 [info] fatal: Unable to create '/voc/work/.git/index.lock': File exists.
+
+Another git process seems to be running in this repository, e.g.
+an editor opened by 'git commit'. Please make sure all processes
+are terminated then try again. If it still fails, a git process
+may have crashed in this repository earlier:
+remove the file manually to continue.

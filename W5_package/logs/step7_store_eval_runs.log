@@ -1,0 +1,26 @@
+STEP:        step7_store_eval_runs
+DESCRIPTION: ensure_schema creates eval_runs table (alongside answers)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:54+00:00
+COMMAND:
+    python -c "
+    import sys, tempfile, os, sqlite3; sys.path.insert(0, '.')
+    from src.pipeline.store import ensure_schema
+    with tempfile.NamedTemporaryFile(suffix='.db', delete=False) as f: path = f.name
+    ensure_schema(path)
+    conn = sqlite3.connect(path)
+    tables = [r[0] for r in conn.execute(\"SELECT name FROM sqlite_master WHERE type='table'\")]
+    eval_cols = [r[1] for r in conn.execute('PRAGMA table_info(eval_runs)').fetchall()]
+    conn.close(); os.unlink(path)
+    print(f'tables: {tables}')
+    print(f'eval_runs columns: {eval_cols}')
+    assert 'answers' in tables and 'eval_runs' in tables
+    for c in ('golden_id', 'accuracy', 'groundedness', 'format', 'reasoning'):
+        assert c in eval_cols, f'missing: {c}'
+    "
+--- OUTPUT ---
+tables: ['answers', 'sqlite_sequence', 'eval_runs']
+eval_runs columns: ['id', 'golden_id', 'question', 'candidate_answer', 'ideal_answer', 'candidate_model', 'judge_model', 'accuracy', 'groundedness', 'format', 'reasoning', 'eval_run_label', 'created_at']
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

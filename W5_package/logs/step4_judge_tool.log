@@ -1,0 +1,17 @@
+STEP:        step4_judge_tool
+DESCRIPTION: RATE_ANSWER_TOOL well-formed
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:51+00:00
+COMMAND:
+    python -c "
+    import sys; sys.path.insert(0, '.')
+    from src.eval.judge import RATE_ANSWER_TOOL
+    assert RATE_ANSWER_TOOL['type'] == 'function'
+    assert RATE_ANSWER_TOOL['function']['name'] == 'rate_answer'
+    print('RATE_ANSWER_TOOL OK')
+    "
+--- OUTPUT ---
+RATE_ANSWER_TOOL OK
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

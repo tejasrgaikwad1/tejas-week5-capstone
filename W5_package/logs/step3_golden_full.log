@@ -1,0 +1,18 @@
+STEP:        step3_golden_full
+DESCRIPTION: golden_set_full.jsonl (20 entries, 14/4/2 coverage)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:50+00:00
+COMMAND:
+    python -c "
+    import sys; sys.path.insert(0, '.')
+    from src.eval.golden import validate_golden_set
+    r = validate_golden_set('data/golden_set_full.jsonl')
+    print(f'full n={r[\"n\"]}, coverage={r[\"coverage\"]}')
+    assert r['n'] == 20, f'expected 20, got {r[\"n\"]}'
+    assert r['coverage'] == {'happy': 14, 'harder': 4, 'edge': 2}, f'unexpected coverage: {r[\"coverage\"]}'
+    "
+--- OUTPUT ---
+full n=20, coverage={'happy': 14, 'harder': 4, 'edge': 2}
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

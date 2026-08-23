@@ -1,0 +1,17 @@
+STEP:        step5_pairwise_tool
+DESCRIPTION: PAIRWISE_TOOL well-formed
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:52+00:00
+COMMAND:
+    python -c "
+    import sys; sys.path.insert(0, '.')
+    from src.eval.pairwise import PAIRWISE_TOOL
+    assert PAIRWISE_TOOL['type'] == 'function'
+    assert PAIRWISE_TOOL['function']['name'] == 'pairwise_verdict'
+    print('PAIRWISE_TOOL OK')
+    "
+--- OUTPUT ---
+PAIRWISE_TOOL OK
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

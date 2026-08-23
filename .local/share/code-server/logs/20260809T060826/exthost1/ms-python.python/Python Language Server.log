@@ -1,0 +1,18 @@
+2026-08-09 06:11:31.757 [info] semantic_tokens_range file:///voc/work/W5_package/scripts/run_eval.py 0:0-79:16
+2026-08-09 06:11:31.766 [info] semantic_tokens_full file:///voc/work/W5_package/scripts/run_eval.py 
+2026-08-09 06:11:31.773 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "4"
+
+2026-08-09 06:11:31.775 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "3"
+
+2026-08-09 06:11:31.779 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "2"
+WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "1"
+
+2026-08-09 06:11:31.779 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "5"
+
+2026-08-09 06:11:31.783 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "5": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-08-09 06:11:31.785 [info] [Error - 6:11:31 AM] Request textDocument/semanticTokens/full failed.
+2026-08-09 06:11:31.788 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]

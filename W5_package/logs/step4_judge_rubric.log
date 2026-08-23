@@ -1,0 +1,22 @@
+STEP:        step4_judge_rubric
+DESCRIPTION: RUBRIC_PROMPT is substantive + names 3 dimensions
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:51+00:00
+COMMAND:
+    python -c "
+    import sys; sys.path.insert(0, '.')
+    from src.eval.judge import RUBRIC_PROMPT
+    words = len(RUBRIC_PROMPT.split())
+    print(f'RUBRIC_PROMPT word count: {words}')
+    assert words > 100, 'rubric too short'
+    lower = RUBRIC_PROMPT.lower()
+    for dim in ('accuracy', 'groundedness', 'format'):
+        assert dim in lower, f'rubric missing dimension: {dim}'
+    print('all 3 dimensions named in rubric')
+    "
+--- OUTPUT ---
+RUBRIC_PROMPT word count: 238
+all 3 dimensions named in rubric
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

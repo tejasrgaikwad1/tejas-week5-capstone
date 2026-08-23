@@ -1,0 +1,22 @@
+STEP:        step10_compute_calibration_pp
+DESCRIPTION: scripts/compute_calibration.py --help (with PYTHONPATH=.)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:54:08+00:00
+COMMAND:
+    PYTHONPATH=. python scripts/compute_calibration.py --help
+--- OUTPUT ---
+usage: compute_calibration.py [-h] [--calibration-file CALIBRATION_FILE]
+                              [--db DB] [--label LABEL]
+
+W5 Activity A — compute judge calibration agreement
+
+options:
+  -h, --help            show this help message and exit
+  --calibration-file CALIBRATION_FILE
+                        Path to the markdown file containing your scores table
+  --db DB               SQLite database containing the eval_runs table
+  --label LABEL         The eval_run_label whose judge verdicts you're
+                        comparing against
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

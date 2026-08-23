@@ -1,0 +1,19 @@
+STEP:        step6_cc_shapes
+DESCRIPTION: Round + CriticCreatorTrace construct
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:53+00:00
+COMMAND:
+    python -c "
+    import sys; sys.path.insert(0, '.')
+    from src.eval.critic_creator import Round, CriticCreatorTrace
+    from src.eval.judge import JudgeScore
+    score = JudgeScore(accuracy=4, groundedness=4, format=4, reasoning='converged')
+    r = Round(round_n=1, draft='answer', critique=score, converged=True)
+    trace = CriticCreatorTrace(question='q', ideal_answer='i', rounds=[r], final_answer='answer', converged_at=1, total_calls=2)
+    print(f'trace converged_at={trace.converged_at}, total_calls={trace.total_calls}')
+    "
+--- OUTPUT ---
+trace converged_at=1, total_calls=2
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

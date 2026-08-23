@@ -1,0 +1,26 @@
+STEP:        step10_run_pairwise_pp
+DESCRIPTION: scripts/run_pairwise.py --help (with PYTHONPATH=.)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:54:06+00:00
+COMMAND:
+    PYTHONPATH=. python scripts/run_pairwise.py --help
+--- OUTPUT ---
+usage: run_pairwise.py [-h] --prompt-v1 PROMPT_V1 --prompt-v2 PROMPT_V2
+                       [--golden-set GOLDEN_SET] [--api-url API_URL]
+                       [--judge-model JUDGE_MODEL] [--output OUTPUT]
+
+W5 Lab Step 4 — pairwise prompt comparison
+
+options:
+  -h, --help            show this help message and exit
+  --prompt-v1 PROMPT_V1
+                        Path to a .txt or .md file with the v1 system prompt
+  --prompt-v2 PROMPT_V2
+                        Path to a .txt or .md file with the v2 system prompt
+  --golden-set GOLDEN_SET
+  --api-url API_URL
+  --judge-model JUDGE_MODEL
+  --output OUTPUT       Where to write per-question results (machine-readable)
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

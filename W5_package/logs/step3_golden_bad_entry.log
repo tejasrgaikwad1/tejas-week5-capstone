@@ -1,0 +1,27 @@
+STEP:        step3_golden_bad_entry
+DESCRIPTION: Invalid id format raises (negative test)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:51+00:00
+COMMAND:
+    python -c "
+    import sys, tempfile, os; sys.path.insert(0, '.')
+    from src.eval.golden import validate_golden_set
+    # Write a temp jsonl with an invalid id
+    bad = '{\"id\": \"BAD-ID\", \"question\": \"x\", \"ideal_answer\": \"x\", \"notes\": \"happy-path. ...\"}'
+    with tempfile.NamedTemporaryFile(suffix='.jsonl', delete=False, mode='w') as f:
+        f.write(bad + '\\n')
+        path = f.name
+    try:
+        validate_golden_set(path)
+        print('FAIL — expected exception')
+        raise SystemExit(1)
+    except (ValueError, Exception) as e:
+        print(f'PASS — got expected error: {type(e).__name__}')
+    finally:
+        os.unlink(path)
+    "
+--- OUTPUT ---
+PASS — got expected error: ValidationError
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

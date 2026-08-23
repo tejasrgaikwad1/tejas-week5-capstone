@@ -1,0 +1,18 @@
+STEP:        step7_store_eval_idempotent
+DESCRIPTION: ensure_schema idempotent (W5)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:53:55+00:00
+COMMAND:
+    python -c "
+    import sys, tempfile, os; sys.path.insert(0, '.')
+    from src.pipeline.store import ensure_schema
+    with tempfile.NamedTemporaryFile(suffix='.db', delete=False) as f: path = f.name
+    ensure_schema(path); ensure_schema(path); ensure_schema(path)
+    os.unlink(path)
+    print('3x ensure_schema OK')
+    "
+--- OUTPUT ---
+3x ensure_schema OK
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS

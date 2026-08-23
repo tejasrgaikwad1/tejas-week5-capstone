@@ -1,0 +1,28 @@
+STEP:        step10_run_eval_lab
+DESCRIPTION: scripts/run_eval.py --help (lab command)
+EXPECTED RC: 0
+TIMESTAMP:   2026-06-20T19:54:04+00:00
+COMMAND:
+    python scripts/run_eval.py --help
+--- OUTPUT ---
+usage: run_eval.py [-h] [--golden-set GOLDEN_SET] [--db DB]
+                   [--api-url API_URL] [--judge-model JUDGE_MODEL]
+                   [--candidate-model-fallback CANDIDATE_MODEL_FALLBACK]
+                   [--label LABEL]
+
+W5 Lab Step 3 — run LLM-as-judge
+
+options:
+  -h, --help            show this help message and exit
+  --golden-set GOLDEN_SET
+  --db DB
+  --api-url API_URL     Your cohort /ask_batched server (uvicorn from W3/W4)
+  --judge-model JUDGE_MODEL
+                        The judge model — gpt-4o or a strong Claude. NOT
+                        gpt-4o-mini.
+  --candidate-model-fallback CANDIDATE_MODEL_FALLBACK
+                        If /ask_batched response lacks a model field
+  --label LABEL         Tag this run in the eval_runs table for later grouping
+--- END ---
+EXIT_CODE: 0
+VERDICT:   PASS
