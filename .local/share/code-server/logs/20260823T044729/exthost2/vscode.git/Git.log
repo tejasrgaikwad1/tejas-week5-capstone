@@ -212,3 +212,102 @@ an editor opened by 'git commit'. Please make sure all processes
 are terminated then try again. If it still fails, a git process
 may have crashed in this repository earlier:
 remove the file manually to continue.
+2026-08-23 04:54:23.420 [info] > git add -A -- . [155ms]
+2026-08-23 04:54:23.594 [info] > git check-ignore -v -z --stdin [17ms]
+2026-08-23 04:54:24.810 [info] > git show --textconv :.git/COMMIT_EDITMSG [13ms]
+2026-08-23 04:54:24.819 [info] > git ls-files --stage -- .git/COMMIT_EDITMSG [20ms]
+2026-08-23 04:54:24.823 [info] > git hash-object -t tree /dev/null [10ms]
+2026-08-23 04:54:24.823 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/.git/COMMIT_EDITMSG.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2F.git%2FCOMMIT_EDITMSG%22%2C%22ref%22%3A%22%22%7D
+2026-08-23 04:54:24.829 [info] > git hash-object -t tree /dev/null [7ms]
+2026-08-23 04:54:24.829 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/.git/COMMIT_EDITMSG.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2F.git%2FCOMMIT_EDITMSG%22%2C%22ref%22%3A%22%22%7D
+2026-08-23 04:55:01.969 [info] > git -c user.useConfigOnly=true commit --quiet [38547ms]
+2026-08-23 04:55:01.970 [info] Aborting commit due to empty commit message.
+2026-08-23 04:55:01.975 [info] > git -c user.useConfigOnly=true commit --quiet [42289ms]
+2026-08-23 04:55:01.975 [info] Aborting commit due to empty commit message.
+2026-08-23 04:55:01.982 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:01.985 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:01.989 [info] > git config --get commit.template [10ms]
+2026-08-23 04:55:01.989 [info] > git config --get commit.template [14ms]
+2026-08-23 04:55:01.998 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [17ms]
+2026-08-23 04:55:01.998 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:55:02.001 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [16ms]
+2026-08-23 04:55:02.001 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:55:02.008 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:02.014 [info] > git config --get commit.template [9ms]
+2026-08-23 04:55:02.020 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [12ms]
+2026-08-23 04:55:02.020 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:55:02.038 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-08-23 04:55:02.236 [info] > git status -z -uall [212ms]
+2026-08-23 04:55:02.728 [info] > git ls-files --stage -- W5_package/RUN_W5.sh [13ms]
+2026-08-23 04:55:02.732 [info] > git show --textconv HEAD:W5_package/RUN_W5.sh [20ms]
+2026-08-23 04:55:02.732 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/W5_package/RUN_W5.sh.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2FW5_package%2FRUN_W5.sh%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-08-23 04:55:02.736 [info] > git ls-tree -l HEAD -- W5_package/RUN_W5.sh [18ms]
+2026-08-23 04:55:02.736 [info] fatal: Not a valid object name HEAD
+2026-08-23 04:55:02.736 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/W5_package/RUN_W5.sh.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2FW5_package%2FRUN_W5.sh%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-08-23 04:55:02.740 [info] > git show --textconv :W5_package/RUN_W5.sh [30ms]
+2026-08-23 04:55:02.748 [info] > git cat-file -s 99e8b2314d1af9f6fa26e5ecd5ac57cbeb013d20 [17ms]
+2026-08-23 04:55:06.899 [info] > git show --textconv :.git/COMMIT_EDITMSG [13ms]
+2026-08-23 04:55:06.899 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/.git/COMMIT_EDITMSG.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2F.git%2FCOMMIT_EDITMSG%22%2C%22ref%22%3A%22%22%7D
+2026-08-23 04:55:06.903 [info] > git ls-files --stage -- .git/COMMIT_EDITMSG [15ms]
+2026-08-23 04:55:06.903 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/.git/COMMIT_EDITMSG.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2F.git%2FCOMMIT_EDITMSG%22%2C%22ref%22%3A%22%22%7D
+2026-08-23 04:55:18.641 [info] > git -c user.useConfigOnly=true commit --quiet [13006ms]
+2026-08-23 04:55:18.641 [info] Aborting commit due to empty commit message.
+2026-08-23 04:55:18.645 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:18.653 [info] > git config --get commit.template [8ms]
+2026-08-23 04:55:18.661 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [14ms]
+2026-08-23 04:55:18.661 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:55:18.681 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [15ms]
+2026-08-23 04:55:18.766 [info] > git status -z -uall [101ms]
+2026-08-23 04:55:18.778 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:18.784 [info] > git config --get commit.template [9ms]
+2026-08-23 04:55:18.791 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-08-23 04:55:18.791 [warning] [Git][getBranch] No such branch: master
+2026-08-23 04:55:18.809 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [13ms]
+2026-08-23 04:55:18.898 [info] > git status -z -uall [104ms]
+2026-08-23 04:55:19.472 [info] > git show --textconv HEAD:W5_package/RUN_W5.sh [17ms]
+2026-08-23 04:55:19.472 [info] > git ls-tree -l HEAD -- W5_package/RUN_W5.sh [13ms]
+2026-08-23 04:55:19.475 [info] fatal: Not a valid object name HEAD
+2026-08-23 04:55:19.476 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/W5_package/RUN_W5.sh.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2FW5_package%2FRUN_W5.sh%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-08-23 04:55:19.476 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/W5_package/RUN_W5.sh.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2FW5_package%2FRUN_W5.sh%22%2C%22ref%22%3A%22HEAD%22%7D
+2026-08-23 04:55:19.481 [info] > git ls-files --stage -- W5_package/RUN_W5.sh [24ms]
+2026-08-23 04:55:19.486 [info] > git show --textconv :W5_package/RUN_W5.sh [33ms]
+2026-08-23 04:55:19.499 [info] > git cat-file -s 99e8b2314d1af9f6fa26e5ecd5ac57cbeb013d20 [13ms]
+2026-08-23 04:55:25.301 [info] > git show --textconv :.git/COMMIT_EDITMSG [13ms]
+2026-08-23 04:55:25.301 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/.git/COMMIT_EDITMSG.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2F.git%2FCOMMIT_EDITMSG%22%2C%22ref%22%3A%22%22%7D
+2026-08-23 04:55:25.306 [info] > git ls-files --stage -- .git/COMMIT_EDITMSG [16ms]
+2026-08-23 04:55:25.306 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/.git/COMMIT_EDITMSG.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2F.git%2FCOMMIT_EDITMSG%22%2C%22ref%22%3A%22%22%7D
+2026-08-23 04:55:34.475 [info] > git check-ignore -v -z --stdin [15ms]
+2026-08-23 04:55:39.946 [info] > git -c user.useConfigOnly=true commit --quiet [16033ms]
+2026-08-23 04:55:39.951 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:39.958 [info] > git config --get commit.template [8ms]
+2026-08-23 04:55:39.982 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [26ms]
+2026-08-23 04:55:40.006 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [19ms]
+2026-08-23 04:55:40.180 [info] > git status -z -uall [195ms]
+2026-08-23 04:55:40.189 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:40.196 [info] > git config --get commit.template [8ms]
+2026-08-23 04:55:40.214 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [23ms]
+2026-08-23 04:55:40.236 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [16ms]
+2026-08-23 04:55:40.319 [info] > git status -z -uall [102ms]
+2026-08-23 04:55:40.497 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:40.503 [info] > git config --get commit.template [9ms]
+2026-08-23 04:55:40.523 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [26ms]
+2026-08-23 04:55:40.547 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [19ms]
+2026-08-23 04:55:40.601 [info] > git ls-files --stage -- W5_package/RUN_W5.sh [13ms]
+2026-08-23 04:55:40.611 [info] > git show --textconv :W5_package/RUN_W5.sh [26ms]
+2026-08-23 04:55:40.618 [info] > git cat-file -s 99e8b2314d1af9f6fa26e5ecd5ac57cbeb013d20 [15ms]
+2026-08-23 04:55:40.635 [info] > git status -z -uall [109ms]
+2026-08-23 04:55:41.544 [info] > git check-ignore -v -z --stdin [14ms]
+2026-08-23 04:55:41.808 [info] > git ls-files --stage -- W5_package/RUN_W5.sh [13ms]
+2026-08-23 04:55:41.826 [info] > git cat-file -s 99e8b2314d1af9f6fa26e5ecd5ac57cbeb013d20 [15ms]
+2026-08-23 04:55:41.917 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat -n50 --skip=0 --topo-order --decorate=full --stdin [1438ms]
+2026-08-23 04:55:42.125 [info] > git show --textconv :W5_package/RUN_W5.sh [24ms]
+2026-08-23 04:55:50.407 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:50.414 [info] > git config --get commit.template [8ms]
+2026-08-23 04:55:50.434 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [25ms]
+2026-08-23 04:55:50.456 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2026-08-23 04:55:50.601 [info] > git status -z -uall [164ms]
+2026-08-23 04:55:55.607 [info] [Git][getRemotes] No remotes found in the git config file
+2026-08-23 04:55:55.615 [info] > git config --get commit.template [8ms]
+2026-08-23 04:55:55.632 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [23ms]
+2026-08-23 04:55:55.655 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [18ms]
+2026-08-23 04:55:55.753 [info] > git status -z -uall [118ms]

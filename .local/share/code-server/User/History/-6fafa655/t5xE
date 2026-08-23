@@ -1,0 +1,240 @@
+Initial commit
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   .bashrc
+#	new file:   .cache/Microsoft/DeveloperTools/deviceid
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-045d6a0ae54fed6b0da5a50a997adec70e084890e8244f4b751aa6d3ced921c2.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-233a820d55e4b9f5cd3102416786cdb3a93c9acb06c8cfda73a5bd79d1653541.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-2b7f2582888e687016aedbea325fc2f1eb73f7ce0623aadff7206772fe64ff7f.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-4faef38afc55f5e61784cb48847421390634634f679c31b24e6570e550351d8a.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-6596fa5fbae2d1660dd75c284f3db6ef49aeb4cbad3b7046a834905116b6980a.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-74612abfb7218926eedbd1adc1d0c5acf6d737bdd55ccc35f6c9080882ea5d48.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-7a381ff3b5fc9a7b8d091b840d9bbdeabaedb5d44e2c4421733ec91393764139.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-7a490fe8257118b18bb5864870791763bdf56a563b9389e24d778035caf9673a.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-7c59c292ca8d5a95245a6b7b32cc5f24b7bb38f8e3c41695dc43661ab8a81385.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-86b53c61631588b5e8db0a3d9cde7a18630071962e3386e84b8bb07e480774c4.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-930a79f42ecc2772ab498c7c474d815dacf0955eba4b946df1c9678f86268771.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-956f1306a58278d4b7341dbaece69bfdc4f336325a7949d631b4c50fb86e379d.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-acdf83cf294984a33321d4e5a53996fe37c26c86d193a5ed87eb61c9d650f50b.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-bd865de6eb2a7a128b2cec7174257bb488d84f48178c2b52d2169504f3206eb2.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-c118f9c0f3fb657f31974f3fa49f705960a45c2aec7494ef9523d099c1e9d1c1.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-c4ec5fbc16b9ea5432c491cccc58c46206005a99df8283a4b71ae20cd56b4436.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-ccac85c7289d28138ac39a0fa83fa2e49ccd34f339c69ff7db16fd5c294b8182.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-cfcf850cc1e1d80e375156f90d8a5f9b815e1ff004d2fb04cb4623be8a488f75.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-d76b9c11915d5e4686f5ba8468f2938ca52c89b5205fa196d03dbf2977204664.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-eaf5d5e4be839d3eb397168312761d429209db9d042628ead7fef1a942e3fd8c.pkl
+#	new file:   .cache/jedi/PARSO-CACHE-LOCK
+#	new file:   .claude/ide/26611.lock
+#	new file:   .claude/ide/28337.lock
+#	new file:   .claude/ide/46019.lock
+#	new file:   .config/code-server/config.yaml
+#	new file:   .dbclient/cache/meta.json
+#	new file:   .gitconfig
+#	new file:   .local/share/code-server/CachedProfilesData/__default__profile__/extensions.builtin.cache
+#	new file:   .local/share/code-server/CachedProfilesData/__default__profile__/extensions.user.cache
+#	new file:   .local/share/code-server/User/History/2fa6f9b9/entries.json
+#	new file:   .local/share/code-server/User/History/2fa6f9b9/s3lB.json
+#	new file:   .local/share/code-server/User/caches/CachedConfigurations/defaults/configurationDefaultsOverrides/configuration.json
+#	new file:   .local/share/code-server/User/caches/CachedConfigurations/folder/-64acccb2/configuration.json
+#	new file:   .local/share/code-server/User/caches/CachedConfigurations/folder/33ad11e8/configuration.json
+#	new file:   .local/share/code-server/User/caches/CachedConfigurations/folder/5c929469/configuration.json
+#	new file:   .local/share/code-server/User/caches/CachedConfigurations/folder/662dbdec/configuration.json
+#	new file:   .local/share/code-server/User/customBuiltinExtensionsCache.json
+#	new file:   .local/share/code-server/User/machineid
+#	new file:   .local/share/code-server/User/settings.json
+#	new file:   .local/share/code-server/User/systemExtensionsCache.json
+#	new file:   .local/share/code-server/User/workspaceStorage/-245cc460/meta.json
+#	new file:   .local/share/code-server/User/workspaceStorage/-245cc460/vscode.lock
+#	new file:   .local/share/code-server/User/workspaceStorage/-6ad0707b/meta.json
+#	new file:   .local/share/code-server/User/workspaceStorage/-6ad0707b/vscode.lock
+#	new file:   .local/share/code-server/User/workspaceStorage/40559823/meta.json
+#	new file:   .local/share/code-server/User/workspaceStorage/40559823/vscode.lock
+#	new file:   .local/share/code-server/coder-logs/code-server-stderr.log
+#	new file:   .local/share/code-server/coder-logs/code-server-stdout.log
+#	new file:   .local/share/code-server/coder.json
+#	new file:   .local/share/code-server/extensions/extensions.json
+#	new file:   .local/share/code-server/heartbeat
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/output_logging_20260725T050657/1-Database Client.log
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/output_logging_20260725T050657/2-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20260725T050642/exthost1/vscode.markdown-language-features/Markdown.log
+#	new file:   .local/share/code-server/logs/20260725T050642/remoteagent.log
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1785568208687.txt
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/output_logging_20260801T071003/1-Database Client.log
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/output_logging_20260801T071003/2-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20260801T070719/exthost1/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20260801T070719/remoteagent.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/output_logging_20260809T060841/1-Database Client.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/output_logging_20260809T060841/2-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/output_logging_20260809T060841/3-Jupyter.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/output_logging_20260809T060841/4-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/output_logging_20260809T060841/5-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20260809T060826/exthost1/vscode.markdown-language-features/Markdown.log
+#	new file:   .local/share/code-server/logs/20260809T060826/ptyhost.log
+#	new file:   .local/share/code-server/logs/20260809T060826/remoteagent.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1787460470538.txt
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/output_logging_20260823T044748/1-Database Client.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/output_logging_20260823T044748/2-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost1/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/output_logging_20260823T044929/1-Database Client.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/output_logging_20260823T044929/2-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20260823T044729/remoteagent.log
+#	new file:   .local/share/code-server/serve-web-key-half
+#	new file:   .npm/_logs/2026-07-25T05_07_03_851Z-debug-0.log
+#	new file:   .npm/_logs/2026-08-09T06_09_03_149Z-debug-0.log
+#	new file:   .ssh/authorized_keys
+#	new file:   .ssh/labsuser.pem
+#	new file:   .voc/.voc
+#	new file:   .voc/.voc_api.json
+#	new file:   W5_package/RUN_W5.md
+#	new file:   W5_package/RUN_W5.sh
+#	new file:   W5_package/data/golden_set.jsonl
+#	new file:   W5_package/data/golden_set_full.jsonl
+#	new file:   W5_package/data/questions.csv
+#	new file:   W5_package/logs/_SUMMARY.log
+#	new file:   W5_package/logs/_uvicorn_real.log
+#	new file:   W5_package/logs/step0_imports_ok.log
+#	new file:   W5_package/logs/step0_openai_key.log
+#	new file:   W5_package/logs/step0_pip_install.log
+#	new file:   W5_package/logs/step0_python_version.log
+#	new file:   W5_package/logs/step10_compute_calibration_lab.log
+#	new file:   W5_package/logs/step10_compute_calibration_pp.log
+#	new file:   W5_package/logs/step10_run_critic_creator_lab.log
+#	new file:   W5_package/logs/step10_run_critic_creator_pp.log
+#	new file:   W5_package/logs/step10_run_eval_lab.log
+#	new file:   W5_package/logs/step10_run_eval_pp.log
+#	new file:   W5_package/logs/step10_run_pairwise_lab.log
+#	new file:   W5_package/logs/step10_run_pairwise_pp.log
+#	new file:   W5_package/logs/step11_pytest.log
+#	new file:   W5_package/logs/step12_live_judge.log
+#	new file:   W5_package/logs/step1_layout_complete.log
+#	new file:   W5_package/logs/step2_w4_carryover.log
+#	new file:   W5_package/logs/step3_golden_bad_entry.log
+#	new file:   W5_package/logs/step3_golden_full.log
+#	new file:   W5_package/logs/step3_golden_sample.log
+#	new file:   W5_package/logs/step4_judge_rubric.log
+#	new file:   W5_package/logs/step4_judge_score.log
+#	new file:   W5_package/logs/step4_judge_tool.log
+#	new file:   W5_package/logs/step5_pairwise_bias.log
+#	new file:   W5_package/logs/step5_pairwise_tool.log
+#	new file:   W5_package/logs/step6_cc_shapes.log
+#	new file:   W5_package/logs/step7_store_eval_idempotent.log
+#	new file:   W5_package/logs/step7_store_eval_runs.log
+#	new file:   W5_package/logs/step8_ask_batched.log
+#	new file:   W5_package/logs/step8_health.log
+#	new file:   W5_package/logs/step9_curl_ask_batched.log
+#	new file:   W5_package/logs/step9_curl_health.log
+#	new file:   W5_package/logs/step9_uvicorn_start.log
+#	new file:   W5_package/logs/step9_uvicorn_stop.log
+#	new file:   W5_package/pytest.ini
+#	new file:   W5_package/reference/adr_0001_capstone_framing_v1_locked.md
+#	new file:   W5_package/reference/critic_creator_trace_template.md
+#	new file:   W5_package/reference/design_review_rubric.md
+#	new file:   W5_package/reference/dr1_facilitator_script.md
+#	new file:   W5_package/reference/dr1_peer_review_form.md
+#	new file:   W5_package/reference/dr1_summary_template.md
+#	new file:   W5_package/reference/eval_run_001_template.md
+#	new file:   W5_package/reference/golden_set_notes_template.md
+#	new file:   W5_package/reference/judge_reference.py
+#	new file:   W5_package/reference/judge_starter.py
+#	new file:   W5_package/reference/prompt_pairwise_001_template.md
+#	new file:   W5_package/reference/stakeholder_map_template.md
+#	new file:   W5_package/requirements.txt
+#	new file:   W5_package/results.db
+#	new file:   W5_package/scripts/compare_models.py
+#	new file:   W5_package/scripts/compute_calibration.py
+#	new file:   W5_package/scripts/migrate_store.py
+#	new file:   W5_package/scripts/run_critic_creator.py
+#	new file:   W5_package/scripts/run_eval.py
+#	new file:   W5_package/scripts/run_pairwise.py
+#	new file:   W5_package/src/__init__.py
+#	new file:   W5_package/src/__pycache__/__init__.cpython-310.pyc
+#	new file:   W5_package/src/api/__init__.py
+#	new file:   W5_package/src/api/__pycache__/__init__.cpython-310.pyc
+#	new file:   W5_package/src/api/__pycache__/main.cpython-310.pyc
+#	new file:   W5_package/src/api/main.py
+#	new file:   W5_package/src/eval/__init__.py
+#	new file:   W5_package/src/eval/__pycache__/__init__.cpython-310.pyc
+#	new file:   W5_package/src/eval/__pycache__/critic_creator.cpython-310.pyc
+#	new file:   W5_package/src/eval/__pycache__/golden.cpython-310.pyc
+#	new file:   W5_package/src/eval/__pycache__/judge.cpython-310.pyc
+#	new file:   W5_package/src/eval/__pycache__/pairwise.cpython-310.pyc
+#	new file:   W5_package/src/eval/critic_creator.py
+#	new file:   W5_package/src/eval/golden.py
+#	new file:   W5_package/src/eval/judge.py
+#	new file:   W5_package/src/eval/pairwise.py
+#	new file:   W5_package/src/pipeline/__init__.py
+#	new file:   W5_package/src/pipeline/__pycache__/__init__.cpython-310.pyc
+#	new file:   W5_package/src/pipeline/__pycache__/cost.cpython-310.pyc
+#	new file:   W5_package/src/pipeline/__pycache__/models.cpython-310.pyc
+#	new file:   W5_package/src/pipeline/__pycache__/pipeline.cpython-310.pyc
+#	new file:   W5_package/src/pipeline/__pycache__/settings.cpython-310.pyc
+#	new file:   W5_package/src/pipeline/__pycache__/store.cpython-310.pyc
+#	new file:   W5_package/src/pipeline/cost.py
+#	new file:   W5_package/src/pipeline/fake_llm.py
+#	new file:   W5_package/src/pipeline/logging_config.py
+#	new file:   W5_package/src/pipeline/models.py
+#	new file:   W5_package/src/pipeline/pipeline.py
+#	new file:   W5_package/src/pipeline/query_results.py
+#	new file:   W5_package/src/pipeline/settings.py
+#	new file:   W5_package/src/pipeline/store.py
+#	new file:   W5_package/tests/__init__.py
+#	new file:   W5_package/tests/__pycache__/__init__.cpython-310.pyc
+#	new file:   W5_package/tests/__pycache__/conftest.cpython-310-pytest-8.4.2.pyc
+#	new file:   W5_package/tests/__pycache__/test_cost.cpython-310-pytest-8.4.2.pyc
+#	new file:   W5_package/tests/__pycache__/test_golden_loader.cpython-310-pytest-8.4.2.pyc
+#	new file:   W5_package/tests/__pycache__/test_judge.cpython-310-pytest-8.4.2.pyc
+#	new file:   W5_package/tests/__pycache__/test_pairwise.cpython-310-pytest-8.4.2.pyc
+#	new file:   W5_package/tests/__pycache__/test_pipeline_w4.cpython-310-pytest-8.4.2.pyc
+#	new file:   W5_package/tests/conftest.py
+#	new file:   W5_package/tests/test_cost.py
+#	new file:   W5_package/tests/test_golden_loader.py
+#	new file:   W5_package/tests/test_judge.py
+#	new file:   W5_package/tests/test_pairwise.py
+#	new file:   W5_package/tests/test_pipeline_w4.py
+#
+# Changes not staged for commit:
+#	modified:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.git/Git.log
+#	modified:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.github-authentication/GitHub Authentication.log
+#
