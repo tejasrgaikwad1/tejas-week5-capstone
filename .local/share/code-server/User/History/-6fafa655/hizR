@@ -1,0 +1,18 @@
+test commit 
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+# Changes to be committed:
+#	new file:   .local/share/code-server/User/History/-6fafa655/MZwL
+#	modified:   .local/share/code-server/User/History/-6fafa655/entries.json
+#	modified:   .local/share/code-server/logs/20260823T044729/exthost2/remoteexthost.log
+#	modified:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.git/Git.log
+#	modified:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.markdown-language-features/Markdown.log
+#	new file:   .local/share/code-server/logs/20260823T044729/ptyhost.log
+#	new file:   .npm/_logs/2026-08-23T05_00_21_101Z-debug-0.log
+#
+# Changes not staged for commit:
+#	modified:   .local/share/code-server/logs/20260823T044729/exthost2/vscode.git/Git.log
+#
